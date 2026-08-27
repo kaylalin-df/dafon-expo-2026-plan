@@ -67,6 +67,14 @@ li b{font-weight:700}
 .next{background:var(--surface);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:18px 22px;margin:20px 0}
 .next h4{margin:0 0 8px;font-size:15px}
 footer{margin-top:64px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+.card img.thumb{width:calc(100% + 44px);margin:-20px -22px 14px;display:block;border-radius:9px 9px 0 0;border-bottom:1px solid var(--line);max-width:none}
+figure{margin:0}
+figure img{width:100%;display:block;border-radius:8px 8px 0 0}
+figure.fig{border:1px solid var(--line);border-radius:9px;overflow:hidden;background:var(--surface)}
+figcaption{font-size:12.5px;color:var(--muted);padding:8px 12px;line-height:1.5}
+figcaption b{color:var(--ink);font-weight:700}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:16px 0}
+.figrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin:16px 0}
 </style>
 </head>
 <body>
@@ -81,24 +89,28 @@ footer{margin-top:64px;padding-top:16px;border-top:1px solid var(--line);font-si
 
 <div class="grid2">
 <div class="card">
+  <img class="thumb" src="img/cover-50p.jpg" alt="2026 循環行銷服務介紹封面">
   <span class="role">影片主幹</span>
   <h4>2026 循環行銷服務介紹（50 頁完整版）</h4>
   <p>最完整：公司簡介、Timeline、四合一回收體系、獎項、關鍵數據、四大服務線、全部案例、ESG 公益。影片的敘事骨架與旁白稿以此為本。</p>
   <p class="file">永續循環服務簡報／6.9MB</p>
 </div>
 <div class="card">
+  <img class="thumb" src="img/cover-26p.jpg" alt="永續循環行銷服務 2026 封面">
   <span class="role">服務章節骨架</span>
   <h4>永續循環行銷服務 2026（26 頁）</h4>
   <p>四大核心服務模組講得最清楚：策展互動、Re:box 回收行動、循環產品開發、加值服務，外加 zero zero APP 與 50 萬社群加值。服務章節照這份的結構走。</p>
   <p class="file">永續循環服務簡報／5.7MB</p>
 </div>
 <div class="card">
+  <img class="thumb" src="img/cover-web18.jpg" alt="202605 循環行銷服務介紹封面">
   <span class="role">高解析視覺素材庫</span>
   <h4>202605 循環行銷服務介紹（18 頁）</h4>
   <p>64MB 高解析版本，案例照片畫質最好（IKEA、美光、Apple、VOGUE、膳魔師、屈臣氏、高鐵、台積電…）。影片畫面與導覽頁案例牆從這份取圖。</p>
   <p class="file">官網-循環行銷服務／64MB</p>
 </div>
 <div class="card">
+  <img class="thumb" src="img/cover-web7.jpg" alt="202605 大豐環保簡介案例版封面">
   <span class="role">短版結構參考</span>
   <h4>202605 大豐環保簡介案例版（7 頁）</h4>
   <p>已經是濃縮過的精華案例版，正好對應「3 分鐘短影片」的取捨邏輯：每個服務模組各留一個代表案例。</p>
@@ -113,6 +125,16 @@ footer{margin-top:64px;padding-top:16px;border-top:1px solid var(--line);font-si
 <li><b>案例品牌（20+）</b>：美光、IKEA、Apple、GQ、VOGUE、膳魔師、屈臣氏、台積電、台灣高鐵、MUJI、愛迪達、好神拖、天下雜誌、白蘭、Curves、中強光電、友達×默克、迪卡儂、富士全錄、遠雄海洋公園</li>
 <li><b>獎項</b>：2026 智慧城市創新應用獎、2025 臺灣循環經濟獎英雄獎、ESG AWARD 酷炫點子獎首獎、Red Dot／iF</li>
 </ul>
+
+<h3>案例素材預覽（取自高解析簡報頁）</h3>
+<div class="gallery">
+<figure class="fig"><img src="img/case-ikea-micron.jpg" alt="IKEA 塑學家永續星任務與美光資收物內循環特展"><figcaption><b>循環主題策展</b>｜IKEA 塑學家永續星任務、美光資收物內循環特展</figcaption></figure>
+<figure class="fig"><img src="img/case-micron.jpg" alt="美光廠內閉循環策展與智能辨識回收機台"><figcaption><b>科技廠閉環</b>｜美光家庭日＋環保月策展、智能辨識回收機台進駐廠內</figcaption></figure>
+<figure class="fig"><img src="img/case-vogue.jpg" alt="VOGUE 臺北時裝週貴賓禮袋"><figcaption><b>再生共創</b>｜VOGUE 野餐日廢塑膠 → 造粒抽紗 → 臺北時裝週貴賓禮袋，連續三年</figcaption></figure>
+<figure class="fig"><img src="img/case-thsr.jpg" alt="台灣高鐵永續循環行動"><figcaption><b>公共運輸標竿</b>｜台灣高鐵車站寶特瓶與餐盒 → 再生環保袋、筆、帽子</figcaption></figure>
+<figure class="fig"><img src="img/zerozero-station.jpg" alt="zero zero 城市環保站"><figcaption><b>zero zero 城市環保站</b>｜回收 × 二手 × 循環，AI 智能展示櫃與 Z 幣兌換</figcaption></figure>
+<figure class="fig"><img src="img/products.jpg" alt="循環商品採購類型"><figcaption><b>循環商品採購</b>｜紡織、餐飲、文具全材質再生品項，附 100% 再生標章</figcaption></figure>
+</div>
 
 <h2><span class="tag">02</span>影片規劃：一長一短，兩種用途</h2>
 <p class="sub">建議做一支主影片，輸出兩個版本——展場牆面無聲循環播，QR 掃進去的是有聲導覽完整版。</p>
@@ -131,6 +153,11 @@ footer{margin-top:64px;padding-top:16px;border-top:1px solid var(--line);font-si
 <div class="ch"><div class="t">01:50</div><div class="body"><h4>案例故事｜三條敘事線</h4><p>品牌回收行動：膳魔師舊換新 900kg、好神拖 300+ 量販店。再生共創：VOGUE 三年禮袋（清運→造粒→抽紗→織袋）、台灣高鐵車站寶特瓶變環保袋。廠內閉環：美光環保月策展＋智能回收機、台積電 T-shirt 循環。</p></div></div>
 <div class="ch"><div class="t">03:50</div><div class="body"><h4>ESG 影響力</h4><p>台灣好回收好生活協會、好好拾光節 33 萬 kg 回收、12 萬 kg CO₂e 減量——服務之外的社會價值。</p></div></div>
 <div class="ch"><div class="t">04:20</div><div class="body"><h4>CTA｜讓循環從這裡開始</h4><p>「留下您的需求，我們 3 個工作天內與您聯繫」→ 導向頁面下方的聯絡表單與 LINE。</p></div></div>
+</div>
+
+<div class="figrow">
+<figure class="fig"><img src="img/biz-map.jpg" alt="四合一回收體系與事業版圖"><figcaption><b>CH1 畫面基底</b>｜四合一回收體系與全台事業版圖（50 頁版 p.4）</figcaption></figure>
+<figure class="fig"><img src="img/four-services.jpg" alt="永續循環行銷四大核心服務"><figcaption><b>CH2 畫面基底</b>｜四大核心服務＋50 萬社群加值（26 頁版 p.6）</figcaption></figure>
 </div>
 
 <h2><span class="tag">03</span>展場動線：QR Code 自助導覽機制</h2>
@@ -153,6 +180,10 @@ footer{margin-top:64px;padding-top:16px;border-top:1px solid var(--line);font-si
 <li><b>聯絡區</b>：①簡短表單（公司／姓名／需求類型／聯絡方式）②加 LINE 官方帳號 ③下載電子版服務簡介（換取 email）</li>
 <li><b>追蹤</b>：QR 連結帶 UTM 參數（utm_source=展覽名稱），會後可統計這場展帶進多少名單</li>
 </ul>
+
+<div class="figrow">
+<figure class="fig"><img src="img/rebox-app.jpg" alt="zero zero APP 與 Re:box 模組回收箱"><figcaption><b>導覽頁可借用的機制圖</b>｜zero zero APP 會員制度與 Re:box 模組回收箱（26 頁版 p.12）</figcaption></figure>
+</div>
 
 <h3>無人值守備援</h3>
 <ul>
@@ -189,5 +220,6 @@ footer{margin-top:64px;padding-top:16px;border-top:1px solid var(--line);font-si
 
 <footer>大豐環保 行銷部 ｜ 素材依據：永續循環服務簡報（2 份）＋官網-循環行銷服務（2 份），2026.08.27 盤點</footer>
 </div>
+
 </body>
 </html>
